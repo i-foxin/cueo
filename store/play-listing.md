@@ -107,3 +107,10 @@ First release of Cueo Teleprompter: voice follow, rehearsal, clean camera record
 ```
 
 4. Personal developer accounts created after November 2023 must run a closed test with at least 12 testers for 14 days before Google allows a production release.
+
+## Internal testing (live)
+
+- Release 1.0.0 (1) published to internal testing on 5 December 2026.
+- Testers: email list "Cueo testers" in Play Console.
+- Join link: https://play.google.com/apps/internaltest/4698702622499296521
+- Website and privacy policy are served from the Westgate VPS (`/var/www/cueo`, nginx site `cueo.westgateithub.com`).

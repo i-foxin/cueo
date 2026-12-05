@@ -114,3 +114,9 @@ First release of Cueo Teleprompter: voice follow, rehearsal, clean camera record
 - Testers: email list "Cueo testers" in Play Console.
 - Join link: https://play.google.com/apps/internaltest/4698702622499296521
 - Website and privacy policy are served from the Westgate VPS (`/var/www/cueo`, nginx site `cueo.westgateithub.com`).
+
+## Production (submitted)
+
+- Release 1.0.0 (1) sent to Google for review on 5 December 2026: 177 countries plus rest of world, full rollout.
+- Managed publishing is off, so the app goes live as soon as Google approves it.
+- Store images are declared as created or edited with AI.

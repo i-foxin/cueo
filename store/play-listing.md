@@ -120,3 +120,8 @@ First release of Cueo Teleprompter: voice follow, rehearsal, clean camera record
 - Release 1.0.0 (1) sent to Google for review on 5 December 2026: 177 countries plus rest of world, full rollout.
 - Managed publishing is off, so the app goes live as soon as Google approves it.
 - Store images are declared as created or edited with AI.
+
+## Live and updates
+
+- 1.0.0 (1) approved and live on 11 Dec 2026: https://play.google.com/store/apps/details?id=com.westgateithub.cueo (IARC Global Rating ID bfd8dc87-3c48-8b4b-8660-3fd753b0f7ca).
+- 1.0.1 (2) sent for review 11 Dec 2026, full rollout: voice follow keeps working while the camera records sound.
